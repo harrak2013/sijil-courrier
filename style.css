@@ -1,0 +1,19 @@
+:root { --ink: #1c2540; --soft: #55607a; --cloth: #17493b; --rule: #c9d6d0; --ground: #e6edea; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 17px/1.9 'Segoe UI', Tahoma, 'Noto Sans Arabic', sans-serif; }
+header { background: var(--cloth); color: #fff; }
+header div, main, footer { max-width: 720px; margin: 0 auto; padding-inline: 24px; }
+header div { display: flex; flex-wrap: wrap; gap: 4px 24px; align-items: baseline; padding-block: 14px; }
+header a { color: #fff; }
+header .name { font-weight: 600; font-size: 19px; text-decoration: none; margin-inline-end: auto; }
+main { margin-block: 28px; padding-block: 24px 32px; background: #fff; border-top: 3px solid var(--cloth); }
+h1 { margin: 0 0 8px; font-size: 30px; line-height: 1.4; color: var(--cloth); }
+h2 { margin: 28px 0 4px; font-size: 20px; line-height: 1.5; }
+p { margin: 0 0 10px; }
+ul { margin: 0 0 10px; padding-inline-start: 22px; }
+li { margin-bottom: 6px; }
+a { color: #4a3a94; }
+a:focus-visible { outline: 3px solid #4a3a94; outline-offset: 2px; }
+header a:focus-visible { outline-color: #fff; }
+section[dir=ltr] { margin-top: 32px; padding-top: 8px; border-top: 1px solid var(--rule); font-size: 16px; line-height: 1.7; }
+footer { padding-block: 0 32px; color: var(--soft); font-size: 15px; }
